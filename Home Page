@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>প্রত্যয়</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>প্রত্যয়</h1>
+    <nav>
+      <ul>
+        <li><a href="#">হোম</a></li>
+        <li><a href="#">আমাদের সম্পর্কে</a></li>
+        <li><a href="#">প্রকল্পসমূহ</a></li>
+        <li><a href="#">যোগাযোগ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>আত্মবিশ্বাসে গড়ে উঠুক আগামীর বাংলাদেশ</h2>
+      <p>প্রত্যয় একটি অরাজনৈতিক সামাজিক সংগঠন, যা সমাজের উন্নয়ন, শিক্ষা, স্বাস্থ্য ও যুব ক্ষমতায়নের লক্ষ্যে কাজ করে।</p>
+      <a href="#" class="btn">আরও জানুন</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© ২০২৫ প্রত্যয় | সকল অধিকার সংরক্ষিত</p>
+  </footer>
+</body>
+</html>
